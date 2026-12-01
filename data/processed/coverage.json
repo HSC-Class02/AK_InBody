@@ -4,7 +4,7 @@
   "corp_code": "00269922",
   "configured_start_year": 2010,
   "standard_api_first_year": 2015,
-  "run_date": "2026-11-01",
+  "run_date": "2026-12-01",
   "years_before_standard_api": [
     2010,
     2011,
@@ -270,6 +270,12 @@
       "report": "q1",
       "fs_div": "CFS",
       "rcept_no": "20260514001453"
+    },
+    {
+      "year": 2026,
+      "report": "q3",
+      "fs_div": "CFS",
+      "rcept_no": "20261116000587"
     }
   ],
   "missing_reports": [
@@ -292,15 +298,10 @@
       "year": 2026,
       "report": "annual",
       "reason": "No filing/data returned"
-    },
-    {
-      "year": 2026,
-      "report": "q3",
-      "reason": "No filing/data returned"
     }
   ],
   "note": "The standard OpenDART full-financial-statements endpoint documents data from 2015 onward. Earlier filings require a separate original-filing/XBRL parser and are not fabricated here.",
-  "period_rows": 65,
+  "period_rows": 66,
   "available_years": [
     2015,
     2016,
